@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohan | Portfolio</title>
+  <meta name="description" content="Modern portfolio for Rohan - product-focused web developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">CR</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#portfolio">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-outline" href="#contact">Let&apos;s Talk</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section id="portfolio" class="hero container reveal">
+      <div class="hero-layout">
+        <div class="hero-main">
+          <p class="eyebrow">PORTFOLIO </p>
+          <h1>
+            Hi This is<br>  <span class="accent">RohanCoumaran
+           </span>
+          </h1>
+          <p class="hero-copy">
+            I&apos;m Rohan, a fullstack developer focused on performance, storytelling,
+            and usable interfaces. Currently crafting products that turn complexity into clarity.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="#contact">Hire Me</a>
+          </div>
+        </div>
+        <figure class="hero-photo-wrap">
+          <img
+            class="hero-photo"
+            src="my-photo.jpg"
+            alt="Rohan portrait"
+            loading="lazy"
+          />
+        </figure>
+        <div class="stat-row">
+          <article>
+            <h2>3</h2>
+            <p>Projects</p>
+          </article>
+          <article>
+            <h2>2</h2>
+            <p>Hackathons</p>
+          </article>
+          <article>
+            <h2>3</h2>
+            <p>Technologies</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section about reveal">
+      <div>
+        <p class="eyebrow">ABOUT</p>
+        <h2>Craft-first development, grounded in strategy.</h2>
+      </div>
+      <div>
+        <p>
+          I work across product teams to connect user goals with business outcomes. My process
+          blends rapid prototyping, careful implementation, and measurable iteration.
+        </p>
+        <p>
+          I focus on robust frontend architecture, clean UI engineering, and practical backend
+          integrations that keep products fast and maintainable.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="container section skills-section reveal">
+      <div class="section-head">
+        <p class="eyebrow">SKILLS</p>
+        <h2>Core tools and strengths</h2>
+      </div>
+      <div class="skills-space-grid">
+        <article class="skills-space-card">
+          <h3>Frontend</h3>
+          <ul class="skills-list">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React</li>
+            <li>Next.js</li>
+          </ul>
+        </article>
+
+        <article class="skills-space-card">
+          <h3>Backend & Data</h3>
+          <ul class="skills-list">
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>REST APIs</li>
+            <li>MongoDB</li>
+            <li>SQL Basics</li>
+          </ul>
+        </article>
+
+        <article class="skills-space-card">
+          <h3>Tools & Workflow</h3>
+          <ul class="skills-list">
+            <li>Git & GitHub</li>
+            <li>Figma to Code</li>
+            <li>Responsive Design</li>
+            <li>Performance Optimization</li>
+            <li>Accessibility (a11y)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="container section reveal">
+      <div class="section-head">
+        <p class="eyebrow">FEATURED WORK</p>
+        <h2>Selected projects</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card tilt-card">
+          <div class="tag">Product Design + React</div>
+          <h3>Atlas Dash</h3>
+          <p>
+            A metrics platform that transformed dense analytics into digestible, actionable views.
+          </p>
+          <a href="#" aria-label="View Atlas Dash case study">Case Study</a>
+        </article>
+
+        <article class="project-card tilt-card">
+          <div class="tag">E-commerce + Performance</div>
+          <h3>Threadline</h3>
+          <p>
+            Headless commerce storefront with sub-second load times and adaptive merchandising.
+          </p>
+          <a href="#" aria-label="View Threadline case study">Case Study</a>
+        </article>
+
+        <article class="project-card tilt-card">
+          <div class="tag">SaaS + Data Visualization</div>
+          <h3>Northstar CRM</h3>
+          <p>
+            Dashboard redesign that improved task completion and reduced support tickets.
+          </p>
+          <a href="#" aria-label="View Northstar CRM case study">Case Study</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container section contact reveal">
+      <div class="contact-layout">
+        <div class="contact-details">
+          <p class="eyebrow">CONTACT</p>
+          <h2>Let&apos;s build something that feels alive.</h2>
+          <ul class="personal-details">
+            <li>
+              <span class="detail-icon" aria-hidden="true">&#9993;</span>
+              <div class="detail-content">
+                <span class="detail-label">Gmail</span>
+                <a href="mailto:dev.rohanc@gmail.com">dev.rohanc@gmail.com</a>
+              </div>
+            </li>
+            <li>
+              <span class="detail-icon" aria-hidden="true">&#128506;</span>
+              <div class="detail-content">  
+                <span class="detail-label">Location</span>
+                <p>Puducherry, India</p>
+              </div>
+            </li>
+          </ul>
+          <div class="social-links" aria-label="Social links">
+            <a href="https://github.com/rohancoumaran" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 0.3C5.37 0.3 0 5.67 0 12.3c0 5.31 3.44 9.82 8.21 11.41.6.11.82-.26.82-.58 0-.29-.01-1.06-.02-2.08-3.34.73-4.04-1.61-4.04-1.61-.55-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.72.08-.72 1.2.08 1.84 1.23 1.84 1.23 1.07 1.84 2.8 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.92 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.16 0 0 1.01-.32 3.3 1.23a11.4 11.4 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.64.24 2.86.12 3.16.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.61-5.49 5.91.43.38.81 1.12.81 2.27 0 1.64-.01 2.95-.01 3.35 0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.3C24 5.67 18.63 0.3 12 0.3z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/rohan-coumaran" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.05-1.86-3.05-1.86 0-2.14 1.45-2.14 2.95v5.67H9.33V9h3.42v1.56h.05c.48-.9 1.63-1.86 3.35-1.86 3.58 0 4.24 2.36 4.24 5.43v6.32zM5.31 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.1 20.45H3.52V9H7.1v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.57C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.71V1.72C24 .77 23.21 0 22.23 0z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Project details
+            <textarea name="message" rows="5" placeholder="What are you building?" required></textarea>
+          </label>
+          <button class="btn btn-solid" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>2026 Rohan. Built with intention.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
