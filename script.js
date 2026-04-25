@@ -115,14 +115,38 @@ tiltCards.forEach((card) => {
 
 const contactForm = document.querySelector('.contact-form');
 
-contactForm?.addEventListener('submit', (event) => {
+contactForm?.addEventListener('submit', async (event) => {
   event.preventDefault();
 
   const submitButton = contactForm.querySelector('button[type="submit"]');
-  if (submitButton) {
-    submitButton.textContent = 'Message Sent';
-    submitButton.setAttribute('disabled', 'true');
+
+  if (!submitButton) {
+    return;
   }
 
-  contactForm.reset();
+  const originalLabel = submitButton.textContent;
+  submitButton.textContent = 'Sending...';
+  submitButton.setAttribute('disabled', 'true');
+
+  try {
+    const formData = new FormData(contactForm);
+    const response = await fetch(contactForm.action, {
+      method: contactForm.method,
+      body: formData,
+      headers: {
+        Accept: 'application/json',
+      },
+    });
+
+    if (!response.ok) {
+      throw new Error('Formspree request failed');
+    }
+
+    submitButton.textContent = 'Message Sent';
+    contactForm.reset();
+  } catch (error) {
+    submitButton.textContent = originalLabel || 'Send Message';
+    submitButton.removeAttribute('disabled');
+    window.alert('Message failed to send. Please try again.');
+  }
 });
